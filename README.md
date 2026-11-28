@@ -10,9 +10,3 @@
 
 - 💻 Minha área é a Engenharia de Computação.
 - 📊 Também atuo como financeiro/faturamento na empresa Certeza Higiene e Limpeza LTDA.
-
-## Projetos em destaque
-
-| Projeto | O que é | Tecnologias |
-|---|---|---|
-| [**Calculadora de Consumo**](https://github.com/NicBuenoh/calculadora-consumo) | Programa de terminal que calcula custo de viagem, autonomia e se compensa abastecer com etanol ou gasolina. | C++ |

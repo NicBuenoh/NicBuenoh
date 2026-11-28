@@ -9,7 +9,7 @@
 ## Sobre mim
 
 - 💻 Minha área é a Engenharia de Computação.
-- 📊 Também atuo na área Financeira.
+- 📊 Também atuo como financeiro/faturamento na empresa Certeza Higiene e Limpeza LTDA.
 - 🎮 Participei em equipe do **Missão 2030**, um jogo 2D em pixel art sobre os Objetivos de Desenvolvimento Sustentável (ODS).
 - 🤝 No jogo, abri pull requests de menu, natação, visual de fases, espinhos e respawn.
 
